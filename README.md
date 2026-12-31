@@ -1,4 +1,5 @@
-![Banner](ChatGPT%20Image%20Apr%2030%2C%202026%2C%2010_59_46%20AM.png)
+<img width="2172" height="724" alt="05c57266-6382-46f9-b298-e1f308d3f07d" src="https://github.com/user-attachments/assets/90dc26a0-1df0-489d-a48f-eb261412e6fa" />
+
 
 # Hi, I'm Khushal Pankhaniya 👋
 
